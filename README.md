@@ -1,6 +1,6 @@
 # Juu Studio · Codex 技能
 
-两项技能可独立使用。共脑帮助你一次讨论一个会影响方案的问题。「形象与风格提取」把参考图整理成形象卡或风格卡，也可以从画册取卡，继续完成产品或画面设计。
+在 [skills/](skills/) 下按任务选择技能，每个目录的 `SKILL.md` 说明适用场景和具体流程。
 
 | 技能 | 在 Codex 里这样说 |
 | --- | --- |
@@ -11,22 +11,29 @@
 
 将本仓库克隆到固定目录，再把所需技能链接到 Codex 能发现的技能目录。每个安装入口都指向同一份仓库文件，修改和拉取更新只需在仓库内进行。若入口已有同名目录，先保留其中的项目配置与本地修改。
 
-在 macOS 或 Linux 上，从本仓库根目录运行以下命令即可为当前用户安装两项技能：
+在 macOS 或 Linux 上，从本仓库根目录运行下例可为当前用户安装共脑。安装其他技能时，把首行改成它在 `skills/` 下的目录名。运行前确认目标目录下尚无同名入口。
 
 ```sh
+skill_name=project-grill
 mkdir -p "$HOME/.agents/skills"
-ln -s "$PWD/skills/project-grill" "$PWD/skills/design-reference-cards" "$HOME/.agents/skills/"
+ln -s "$PWD/skills/$skill_name" "$HOME/.agents/skills/$skill_name"
 ```
 
-以上命令适用于两个目标入口都不存在的情况。仅对某个项目启用时，可将链接放进该项目的 `.agents/skills/`。Windows 也可以在 `%USERPROFILE%\.agents\skills\` 下为两个技能分别建立指向仓库目录的目录联接。工作室专属的画册或讨论记录地址写入工作区的 `AGENTS.md` 或其链接的项目文档。[Codex 技能目录说明](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+仅对某个项目启用时，可将链接放进该项目的 `.agents/skills/`。Windows 可以在 `%USERPROFILE%\.agents\skills\` 下为所选技能建立指向对应仓库目录的目录联接。[Codex 技能目录说明](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 在目标项目的新对话里发送上表的示例。日常也可以说「调用共脑」或「给这个形象做张卡」。若安装后暂时找不到技能，重新打开 Codex。
 
 ### 使用时更新
 
-用目录链接安装后，可在本仓库运行 `git config --local juusSkills.updateOnUse true`。之后，每次新请求实际用到任一技能时，Codex 会先执行仓库的更新脚本。同一请求用到两项技能时共用一次检查。拉到新提交后，Codex 重新读取技能说明，再处理当前请求。
+可在本仓库运行 `git config --local juusSkills.updateOnUse true` 开启更新。每个新请求首次使用本仓库技能时，从 `SKILL.md` 的真实目录向上两级找到仓库根目录。若仓库本地配置 `juusSkills.updateOnUse` 为 `true`，在根目录运行 `sh scripts/update-on-use.sh`。同一请求共用一次检查。拉到新提交后，重新读取本次用到的技能说明和资料，再处理请求。
 
-检查针对 `Oran929/JUUS_Skills` 的 `origin/main`。在干净的 `main` 分支上只做快进更新。本地有改动、分支已分叉或 GitHub 暂时不可达时，继续使用本地版本。可用 `git config --local juusSkills.updateOnUse false` 关闭。
+[更新脚本](scripts/update-on-use.sh)检查 `Oran929/JUUS_Skills` 的 `origin/main`，在干净的 `main` 分支上只做快进更新。本地有改动、分支已分叉或更新失败时，说明原因，继续使用本地版本。可用 `git config --local juusSkills.updateOnUse false` 关闭。
+
+## 维护与同步
+
+- 工作室自有技能统一在本仓库的 `skills/<技能名>/` 下维护。新增技能时，在 `SKILL.md` 开头链接本页的「使用时更新」约定，并在上表添加入口和调用示例。项目专属地址与约定保存在对应工作区，通过该工作区的 `AGENTS.md` 及其链接的资料索引查找。
+- 修改本仓库后，核对受影响的技能入口、相对链接和实际差异。只暂存本次任务的文件，在同一次任务中将相关改动一并提交到 `main`，推送到 `Oran929/JUUS_Skills` 的 `origin/main`。
+- 若远端已有新提交，先整合并保留双方的改动，再推送。回读远端 `main` 确认其包含本次提交后，再报告同步完成。
 
 ## 项目资料
 
