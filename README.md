@@ -22,6 +22,12 @@ ln -s "$PWD/skills/project-grill" "$PWD/skills/design-reference-cards" "$HOME/.a
 
 在目标项目的新对话里发送上表的示例。日常也可以说「调用共脑」或「给这个形象做张卡」。若安装后暂时找不到技能，重新打开 Codex。
 
+### 使用时更新
+
+用目录链接安装后，可在本仓库运行 `git config --local juusSkills.updateOnUse true`。之后，每次新请求实际用到任一技能时，Codex 会先执行仓库的更新脚本。同一请求用到两项技能时共用一次检查。拉到新提交后，Codex 重新读取技能说明，再处理当前请求。
+
+检查针对 `Oran929/JUUS_Skills` 的 `origin/main`。在干净的 `main` 分支上只做快进更新。本地有改动、分支已分叉或 GitHub 暂时不可达时，继续使用本地版本。可用 `git config --local juusSkills.updateOnUse false` 关闭。
+
 ## 项目资料
 
 共脑可直接在聊天中讨论。需要跨聊天接续时，告诉它应更新哪份本地 Markdown 或哪篇飞书文档。使用飞书需要当前 Codex 环境已能访问该文档。
