@@ -9,9 +9,16 @@
 
 ## 安装
 
-打开本目录的 `skills/`，将想使用的技能文件夹完整复制到目标项目的 `.agents/skills/`。以共脑为例，复制后应能打开 `.agents/skills/project-grill/SKILL.md`。保留每项技能内的 `agents/` 和随附资源。
+将本仓库克隆到固定目录，再把所需技能链接到 Codex 能发现的技能目录。每个安装入口都指向同一份仓库文件，修改和拉取更新只需在仓库内进行。若入口已有同名目录，先保留其中的项目配置与本地修改。
 
-如果希望个人所有项目都能用，可以把选定的技能复制到用户目录下的 `.agents/skills/`，即 macOS 的 `~/.agents/skills/` 或 Windows 的 `%USERPROFILE%\.agents\skills\`。若目标已有同名技能，先核对自己的修改，再决定是否替换。[Codex 技能目录说明](https://learn.chatgpt.com/docs/build-skills)
+在 macOS 或 Linux 上，从本仓库根目录运行以下命令即可为当前用户安装两项技能：
+
+```sh
+mkdir -p "$HOME/.agents/skills"
+ln -s "$PWD/skills/project-grill" "$PWD/skills/design-reference-cards" "$HOME/.agents/skills/"
+```
+
+以上命令适用于两个目标入口都不存在的情况。仅对某个项目启用时，可将链接放进该项目的 `.agents/skills/`。Windows 也可以在 `%USERPROFILE%\.agents\skills\` 下为两个技能分别建立指向仓库目录的目录联接。工作室专属的画册或讨论记录地址写入工作区的 `AGENTS.md` 或其链接的项目文档。[Codex 技能目录说明](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 在目标项目的新对话里发送上表的示例。日常也可以说「调用共脑」或「给这个形象做张卡」。若安装后暂时找不到技能，重新打开 Codex。
 
