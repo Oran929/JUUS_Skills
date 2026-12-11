@@ -1,0 +1,4 @@
+interface:
+  display_name: "共脑"
+  short_description: "结合项目资料逐项澄清需求，按约定用飞书或 Markdown 记录决定并接续讨论"
+  default_prompt: "调用共脑（$project-grill），先查项目资料和已有讨论记录，从当前最重要的一个问题开始，按约定记下决定和下一问。"

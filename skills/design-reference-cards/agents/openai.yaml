@@ -1,0 +1,4 @@
+interface:
+  display_name: "形象与风格提取"
+  short_description: "从参考图制作形象卡与风格卡，按卡名从飞书画册取用图文并继续设计"
+  default_prompt: "用 $design-reference-cards 把我选定的参考图做成风格卡，分段写出要保留的和可以换的。"
