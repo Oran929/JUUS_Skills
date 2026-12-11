@@ -39,6 +39,4 @@ ln -s "$PWD/skills/$skill_name" "$HOME/.agents/skills/$skill_name"
 
 共脑可直接在聊天中讨论。需要跨聊天接续时，告诉它应更新哪份本地 Markdown 或哪篇飞书文档。使用飞书需要当前 Codex 环境已能访问该文档。
 
-形象卡可以按随包的模板填写。风格卡以选定的参考图为封面，正文按要点分段，先写要保留的，再写可以换的，最后给出一句可直接用的描述。[形象卡模板](skills/design-reference-cards/assets/形象卡模板.md)
-
-已有飞书画册时，把画册或记录链接交给 Codex，并说明这次是查卡做设计、制卡入册，还是更新已有卡。人按封面挑选，Agent 按卡名和类型定位记录。正文、图版和来源保存在同一条记录里。[飞书画册流程](skills/design-reference-cards/references/feishu-album.md)
+制卡见[形象与风格提取](skills/design-reference-cards/SKILL.md)，可直接填写[形象卡模板](skills/design-reference-cards/assets/形象卡模板.md)。已有飞书画册时，把画册或记录链接交给 Codex。[飞书画册流程](skills/design-reference-cards/references/feishu-album.md)
