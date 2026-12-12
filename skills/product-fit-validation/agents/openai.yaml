@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品配合与尺寸验证"
+  short_description: "核实配合件的使用尺寸，建立参数化占位模型，通过局部试装调整间隙"
+  default_prompt: "用 $product-fit-validation 为带膜卡夹设计试装框，检查能否放到底，列出还需要实测的部位。"
