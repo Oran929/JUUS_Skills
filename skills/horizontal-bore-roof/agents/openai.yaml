@@ -1,0 +1,4 @@
+interface:
+  display_name: "水平孔的孔顶选择"
+  short_description: "按实际贴床方向比较圆孔与斜顶孔，保留轴心和配合面并核对孔顶成形"
+  default_prompt: "用 $horizontal-bore-roof 检查翻面打印后的铰耳孔顶，保留外观和轴心，给出同向试片。"

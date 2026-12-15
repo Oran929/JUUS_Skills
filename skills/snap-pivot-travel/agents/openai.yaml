@@ -1,0 +1,4 @@
+interface:
+  display_name: "卡轴装入时的弹性让位"
+  short_description: "核对卡轴越过挡边的路径、实际让位需求、回弹防脱与拆卸条件"
+  default_prompt: "用 $snap-pivot-travel 核对折叠支架卡轴的装入路径和回弹，列出试件需保留的部位。"

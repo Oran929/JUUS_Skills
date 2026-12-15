@@ -1,0 +1,4 @@
+interface:
+  display_name: "开合结构选型"
+  short_description: "根据维修、轴线与释放要求，比较穿销、原位转轴与柔性铰链"
+  default_prompt: "用 $hinge-family-selection 为可更换的盒盖选择铰链，说明备选失效的条件和最小验证办法。"

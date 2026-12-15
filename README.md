@@ -7,6 +7,10 @@
 | [共脑](skills/project-grill/SKILL.md) | `用 $project-grill 讨论项目的导出流程。先看现有实现，把相关问题合并提问，争取三批内问完。` |
 | [形象与风格提取](skills/design-reference-cards/SKILL.md) | 附上参考图后说 `用 $design-reference-cards 做一张形象卡，标出轮廓、比例和最能认出它的局部。` 或 `用我选定的图做风格卡，把要保留的和可以换的分开写。` |
 | [产品配合与尺寸验证](skills/product-fit-validation/SKILL.md) | `用 $product-fit-validation 检查带膜卡夹能否放到底。先做四边试装框，保留袋角空间，注明哪些还要实测。` |
+| [开合结构选型](skills/hinge-family-selection/SKILL.md) | `用 $hinge-family-selection 为可更换的盒盖选择铰链，说明备选失效的条件和最小验证办法。` |
+| [水平孔的孔顶选择](skills/horizontal-bore-roof/SKILL.md) | `用 $horizontal-bore-roof 检查翻面打印后的铰耳孔顶，保留外观和轴心，给出同向试片。` |
+| [卡轴装入时的弹性让位](skills/snap-pivot-travel/SKILL.md) | `用 $snap-pivot-travel 核对折叠支架卡轴的装入路径和回弹，列出试件需保留的部位。` |
+| [原位转轴的净空与防脱](skills/print-in-place-clearance/SKILL.md) | `用 $print-in-place-clearance 检查收腰转轴放大间隙后的斜肩净空、首动和防脱。` |
 
 ## 安装
 

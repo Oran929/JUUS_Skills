@@ -1,0 +1,4 @@
+interface:
+  display_name: "原位转轴的净空与防脱"
+  short_description: "区分径向、轴向与斜面净空，检查原位打印转轴能否分离并保留防脱"
+  default_prompt: "用 $print-in-place-clearance 检查收腰转轴放大间隙后的斜肩净空、首动和防脱。"
