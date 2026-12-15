@@ -4,7 +4,7 @@
 
 | 技能 | 在 Codex 里这样说 |
 | --- | --- |
-| [共脑](skills/project-grill/SKILL.md) | `用 $project-grill 讨论项目的导出流程。先看现有实现，然后跟我逐项确认。` |
+| [共脑](skills/project-grill/SKILL.md) | `用 $project-grill 讨论项目的导出流程。先看现有实现，把相关问题合并提问，争取三批内问完。` |
 | [形象与风格提取](skills/design-reference-cards/SKILL.md) | 附上参考图后说 `用 $design-reference-cards 做一张形象卡，标出轮廓、比例和最能认出它的局部。` 或 `用我选定的图做风格卡，把要保留的和可以换的分开写。` |
 | [产品配合与尺寸验证](skills/product-fit-validation/SKILL.md) | `用 $product-fit-validation 检查带膜卡夹能否放到底。先做四边试装框，保留袋角空间，注明哪些还要实测。` |
 
