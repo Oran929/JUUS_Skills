@@ -1,4 +1,4 @@
 interface:
   display_name: "共脑"
-  short_description: "结合项目资料分批澄清需求，争取三批内问完，按约定记录决定并接续讨论"
-  default_prompt: "调用共脑（$project-grill），先查项目资料和已有决定，把能一起回答的取舍合并提问，争取三批内问完。按约定记录已确认的决定和待议事项。"
+  short_description: "分批讨论、记录决定，按需规划开发阶段、交付可试用成果并由主理人验收"
+  default_prompt: "调用共脑（$project-grill），从当前进度继续，分批讨论并按约定记录决定。需要分阶段开发时，先定各阶段交付物和验收标准。"

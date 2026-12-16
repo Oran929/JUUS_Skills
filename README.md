@@ -4,7 +4,8 @@
 
 | 技能 | 在 Codex 里这样说 |
 | --- | --- |
-| [共脑](skills/project-grill/SKILL.md) | `用 $project-grill 讨论项目的导出流程。先看现有实现，把相关问题合并提问，争取三批内问完。` |
+| [共脑](skills/project-grill/SKILL.md) | `用 $project-grill 分批讨论导出流程，说明各选项的影响，记录我确认的决定。` |
+| [共脑 · 开发协作](skills/project-grill/SKILL.md#按当前任务选择) | `用 $project-grill 和我分批定需求，再规划每阶段的范围、成果和验收标准。计划定好后你自主开发、测试，逐阶段交给我验收。` |
 | [形象与风格提取](skills/design-reference-cards/SKILL.md) | 附上参考图后说 `用 $design-reference-cards 做一张形象卡，标出轮廓、比例和最能认出它的局部。` 或 `用我选定的图做风格卡，把要保留的和可以换的分开写。` |
 | [产品配合与尺寸验证](skills/product-fit-validation/SKILL.md) | `用 $product-fit-validation 检查带膜卡夹能否放到底。先做四边试装框，保留袋角空间，注明哪些还要实测。` |
 | [开合结构选型](skills/hinge-family-selection/SKILL.md) | `用 $hinge-family-selection 为可更换的盒盖选择铰链，说明备选失效的条件和最小验证办法。` |
@@ -43,5 +44,7 @@ ln -s "$PWD/skills/$skill_name" "$HOME/.agents/skills/$skill_name"
 ## 项目资料
 
 共脑可直接在聊天中讨论。需要跨聊天接续时，告诉它应更新哪份本地 Markdown 或哪篇飞书文档。使用飞书需要当前 Codex 环境已能访问该文档。
+
+开发协作沿用共脑的同一个入口和议题。按当前步骤读取说明，支持从已有计划、返修意见或待验收版本接续。计划按交付成果和验收标准组织，不估工期。自测后交给主理人试用，确认通过再结束本阶段。
 
 制卡见[形象与风格提取](skills/design-reference-cards/SKILL.md)，可直接填写[形象卡模板](skills/design-reference-cards/assets/形象卡模板.md)。已有飞书画册时，把画册或记录链接交给 Codex。[飞书画册流程](skills/design-reference-cards/references/feishu-album.md)
